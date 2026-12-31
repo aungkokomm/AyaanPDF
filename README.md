@@ -319,5 +319,13 @@ It stands on the work of many others, each under its own licence. See [THIRD-PAR
 To the people behind PDFium, pdfium-render, rustybuzz, lopdf, SkiaSharp, Tesseract and Leptonica; to Kaung Sithu for mmpdfkit and the Myanmar recognition model; to Princeton University for WordNet; and to the makers of the Oswald font and Tabler Icons.
 
 ---
+### Technical Article
+
+**The Engineering of In-Place Complex Script PDF Editing**
+
+Explore the engineering challenges behind Ayaan PDF's approach to editing complex-script text directly within PDF documents, including Myanmar Unicode shaping, glyph-to-Unicode recovery, caret mapping, and live OpenType reshaping.
+
+[Read the full article →](https://aungkokomm.github.io/blog/ayaan-pdf-and-the-engineering-of-in-place-complex-script-pdf-edi/)
+
 
 <p align="center"><sub>MIT licensed · © 2026 Aung Ko Ko · <a href="https://aungkokomm.github.io/">more of my apps</a></sub></p>
