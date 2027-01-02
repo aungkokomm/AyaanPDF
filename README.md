@@ -328,4 +328,4 @@ Explore the engineering challenges behind Ayaan PDF's approach to editing comple
 [Read the full article →](https://aungkokomm.github.io/blog/ayaan-pdf-and-the-engineering-of-in-place-complex-script-pdf-edi/)
 
 
-<p align="center"><sub>MIT licensed · © 2026 Aung Ko Ko · <a href="https://aungkokomm.github.io/">more of my apps</a></sub></p>
+<p align="center"><sub>MIT licensed · © 2027 Aung Ko Ko · <a href="https://aungkokomm.github.io/">more of my apps</a></sub></p>
